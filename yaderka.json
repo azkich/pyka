@@ -166,5 +166,12 @@
     "Gender": "Мужской",
     "role": "Участник",
     "About": ""
+  },
+  {
+    "name": "Stefence",
+    "age": "",
+    "Gender": "",
+    "role": "Сборщик",
+    "About": ""
   }
 ]
